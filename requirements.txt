@@ -1,0 +1,6 @@
+anthropic
+pandas
+openpyxl
+pypdf
+requests
+python-dotenv
